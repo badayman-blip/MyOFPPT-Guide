@@ -1,0 +1,18 @@
+[
+  { "id": 1, "title": "Stage Développeur Front-end", "company": "Atlas Tech", "city": "Casablanca", "filiere": "Développement Digital", "type": "Hybride", "duration": "2 mois" },
+  { "id": 2, "title": "Stage Support IT", "company": "Khenifra Connect", "city": "Khénifra", "filiere": "Infrastructure Digitale", "type": "Présentiel", "duration": "1 mois" },
+  { "id": 3, "title": "Assistant Gestion", "company": "MediCom Services", "city": "Rabat", "filiere": "Gestion", "type": "Présentiel", "duration": "3 mois" },
+  { "id": 4, "title": "Commercial Junior", "company": "MediCom Services", "city": "Fès", "filiere": "Commerce", "type": "Terrain", "duration": "2 mois" },
+  { "id": 5, "title": "Technicien Maintenance", "company": "Beni Mellal Industrie", "city": "Béni Mellal", "filiere": "Maintenance", "type": "Présentiel", "duration": "2 mois" },
+  { "id": 6, "title": "Technicien Réseaux", "company": "Khenifra Connect", "city": "Khénifra", "filiere": "Réseaux", "type": "Présentiel", "duration": "2 mois" },
+  { "id": 7, "title": "Stage Installation Électrique", "company": "Beni Mellal Industrie", "city": "Marrakech", "filiere": "Électricité", "type": "Chantier", "duration": "1 mois" },
+  { "id": 8, "title": "Intégrateur Web", "company": "Atlas Tech", "city": "Rabat", "filiere": "Développement Digital", "type": "Remote", "duration": "2 mois" },
+  { "id": 9, "title": "Assistant Back-office", "company": "Atlas Tech", "city": "Casablanca", "filiere": "Gestion", "type": "Hybride", "duration": "2 mois" },
+  { "id": 10, "title": "Support Réseaux N1", "company": "Khenifra Connect", "city": "Fès", "filiere": "Réseaux", "type": "Présentiel", "duration": "3 mois" },
+  { "id": 11, "title": "Stage Prospection", "company": "MediCom Services", "city": "Casablanca", "filiere": "Commerce", "type": "Hybride", "duration": "2 mois" },
+  { "id": 12, "title": "Technicien Systèmes", "company": "Atlas Tech", "city": "Rabat", "filiere": "Infrastructure Digitale", "type": "Remote", "duration": "2 mois" },
+  { "id": 13, "title": "Stage Qualité Maintenance", "company": "Beni Mellal Industrie", "city": "Béni Mellal", "filiere": "Maintenance", "type": "Présentiel", "duration": "2 mois" },
+  { "id": 14, "title": "Assistant Électricité Bâtiment", "company": "Beni Mellal Industrie", "city": "Khénifra", "filiere": "Électricité", "type": "Chantier", "duration": "1 mois" },
+  { "id": 15, "title": "Développeur Full Stack Stagiaire", "company": "Atlas Tech", "city": "Marrakech", "filiere": "Développement Digital", "type": "Hybride", "duration": "3 mois" },
+  { "id": 16, "title": "Chargé Relation Client", "company": "MediCom Services", "city": "Rabat", "filiere": "Commerce", "type": "Présentiel", "duration": "2 mois" }
+]

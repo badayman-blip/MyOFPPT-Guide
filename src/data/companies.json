@@ -1,0 +1,6 @@
+[
+  { "id": 1, "name": "Atlas Tech", "city": "Casablanca", "sector": "Digital", "contact": "talent@atlas-tech.ma" },
+  { "id": 2, "name": "MediCom Services", "city": "Rabat", "sector": "Commerce", "contact": "hr@medicom.ma" },
+  { "id": 3, "name": "Beni Mellal Industrie", "city": "Béni Mellal", "sector": "Maintenance", "contact": "stage@bmi.ma" },
+  { "id": 4, "name": "Khenifra Connect", "city": "Khénifra", "sector": "Réseaux", "contact": "jobs@kconnect.ma" }
+]

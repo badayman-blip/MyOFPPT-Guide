@@ -1,0 +1,9 @@
+[
+  { "filiere": "Infrastructure Digitale", "skills": ["Linux", "Virtualisation", "Cybersécurité de base", "Support utilisateurs", "Documentation technique"] },
+  { "filiere": "Développement Digital", "skills": ["React", "JavaScript", "API REST", "Git/GitHub", "UI responsive"] },
+  { "filiere": "Gestion", "skills": ["Excel avancé", "Classement documentaire", "Communication professionnelle", "Suivi des dépenses", "ERP basics"] },
+  { "filiere": "Commerce", "skills": ["Prospection", "Négociation", "CRM", "Reporting commercial", "Relation client"] },
+  { "filiere": "Électricité", "skills": ["Lecture de plans", "Sécurité chantier", "Câblage", "Diagnostic pannes", "Maintenance préventive"] },
+  { "filiere": "Maintenance", "skills": ["GMAO", "Diagnostic", "Qualité", "Rapport technique", "Intervention terrain"] },
+  { "filiere": "Réseaux", "skills": ["TCP/IP", "Switching", "Routing", "Support N1", "Supervision"] }
+]

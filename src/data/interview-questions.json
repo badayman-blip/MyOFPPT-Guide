@@ -1,0 +1,22 @@
+[
+  {
+    "question": "عرف بنفسك / Présentez-vous",
+    "answerAr": "قدّم نفسك في دقيقة واحدة: الاسم، الشعبة، أهم مشروع أو تدريب، ولماذا أنت مهتم بهذا Stage.",
+    "answerFr": "Présentez votre parcours, votre filière, un projet concret et ce que vous cherchez à apprendre pendant le stage."
+  },
+  {
+    "question": "ما هي نقاط قوتك؟ / Quels sont vos points forts ?",
+    "answerAr": "اختر 2 إلى 3 نقاط مرتبطة بالمنصب مثل الانضباط، سرعة التعلم، والعمل الجماعي مع مثال مختصر.",
+    "answerFr": "Choisissez des qualités liées au poste et illustrez-les avec une situation réelle."
+  },
+  {
+    "question": "كيف تتعامل مع الضغط؟ / Comment gérez-vous le stress ?",
+    "answerAr": "اشرح أنك ترتب الأولويات، تطلب التوضيح عند الحاجة، وتحافظ على جودة العمل.",
+    "answerFr": "Montrez une méthode: priorisation, communication claire et suivi des tâches."
+  },
+  {
+    "question": "لماذا اخترت هذه الشركة؟ / Pourquoi notre entreprise ?",
+    "answerAr": "اربط بين نشاط الشركة، تخصصك، وما تريد تعلمه أو تقديمه.",
+    "answerFr": "Reliez votre filière à l'activité de l'entreprise et à vos objectifs professionnels."
+  }
+]

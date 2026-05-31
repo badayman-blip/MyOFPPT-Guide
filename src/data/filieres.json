@@ -1,0 +1,44 @@
+[
+  {
+    "id": "infrastructure-digitale",
+    "name": "Infrastructure Digitale",
+    "careers": ["Technicien support", "Administrateur systèmes junior", "Technicien cloud", "Superviseur IT"],
+    "tips": ["ركز على Linux وWindows Server", "تعلم مراقبة الشبكات والأمن الأساسي", "أنجز مشاريع homelab موثقة"]
+  },
+  {
+    "id": "developpement-digital",
+    "name": "Développement Digital",
+    "careers": ["Développeur Front-end", "Développeur Full Stack", "Intégrateur Web", "QA Junior"],
+    "tips": ["ابنِ portfolio حقيقي", "أتقن Git وJavaScript", "تمرن على شرح مشاريعك للمشغل"]
+  },
+  {
+    "id": "gestion",
+    "name": "Gestion",
+    "careers": ["Assistant administratif", "Comptable junior", "Agent de facturation", "Chargé de back-office"],
+    "tips": ["حافظ على دقة الوثائق", "استعمل Excel باحتراف", "طور تواصلك الإداري"]
+  },
+  {
+    "id": "commerce",
+    "name": "Commerce",
+    "careers": ["Commercial terrain", "Conseiller client", "Chargé de prospection", "Inside sales"],
+    "tips": ["تدرب على pitch قصير", "أظهر نتائج قابلة للقياس", "أتقن CRM ومهارات التفاوض"]
+  },
+  {
+    "id": "electricite",
+    "name": "Électricité",
+    "careers": ["Technicien maintenance électrique", "Installateur", "Chef d'équipe junior", "Technicien chantier"],
+    "tips": ["راجع normes de sécurité", "وثق التدخلات التقنية", "طوّر قراءة المخططات"]
+  },
+  {
+    "id": "maintenance",
+    "name": "Maintenance",
+    "careers": ["Technicien maintenance industrielle", "Agent SAV", "Technicien méthodes", "Technicien qualité"],
+    "tips": ["اربط الدراسة بالميدان", "أتقن diagnostics", "تعلم rédaction des rapports"]
+  },
+  {
+    "id": "reseaux",
+    "name": "Réseaux",
+    "careers": ["Technicien réseaux", "Support N1", "Installateur fibre", "Technicien télécom"],
+    "tips": ["تمرن على configuration routeurs/switches", "احصل على notions Cisco", "تعلم التعامل مع incidents"]
+  }
+]
